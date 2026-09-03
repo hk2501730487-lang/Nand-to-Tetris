@@ -1,3 +1,1 @@
 ## Nand-to-Tetris
-
-#Not
